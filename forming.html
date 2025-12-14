@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Library Management System - Return </title>
+</head>
+
+<body bgcolor="lavenderblush">
+    <h1>Library Management System</h1>
+    <h2><hr>Book Return Details</hr></h2>
+    <hr>
+
+<form>
+        <label><b>Library Card Number:</b></label><br>
+        <input type="number" name="cardno" placeholder="Enter Library Card Number" required><br><br>
+
+        <label><b>Book ID:</b></label><br>
+        <input type="number" name="bookid" placeholder="Enter Book ID" required><br><br>
+
+        <label><b>Book Name:</b></label><br>
+        <input type="text" name="bookname" placeholder="Enter Book Name" required><br><br>
+
+        <label><b>Issued To (Student/Member Name):</b></label><br>
+        <input type="text" name="username" placeholder="Enter Your Full Name" required><br><br>
+
+        <label><b>Issued Date:</b></label><br>
+        <input type="date" name="issueddate" required><br><br>
+
+        <label><b>Return Date:</b></label><br>
+        <input type="date" name="returndate" required><br><br>
+
+        <label><b>Return Condition:</b></label><br>
+        <select name="condition" required>
+            <option value="">Select Book Condition</option>
+            <option>Good Condition</option>
+            <option>Some Pages Torn</option>
+            <option>Cover Damaged</option>
+            <option>Lost Pages</option>
+        </select><br><br>
+
+        <label><b>Late Return:</b></label><br>
+        <select name="late">
+            <option>No (On Time)</option>
+            <option>Yes — Fine Applicable</option>
+        </select><br><br>
+
+        <label><b>Fine Amount (If Any):</b></label><br>
+        <input type="number" name="fine" placeholder="Enter Fine in Rs"><br><br>
+
+        <label><b>Book Rack / Section:</b></label><br>
+        <input type="text" name="rack" placeholder="Example: Rack B3 / Section Novel"><br><br>
+
+        <label><b>Checked By (Librarian Name):</b></label><br>
+        <input type="text" name="librarian" placeholder="Enter Librarian Name"><br><br>
+
+        <label><b>Remarks:</b></label><br>
+        <textarea name="remarks" rows="3" cols="30" placeholder="Any additional comments"></textarea><br><br>
+
+        <input type="submit" value="Submit Return">
+        <input type="reset" value="Clear">
+    </form>
+
+    <hr>
+    <h3>Thank you for returning the book!</h3>
+</body>
+</html>
